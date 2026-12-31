@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "botradar"
+version = "1.0.0"
+description = "Find the robots in a web server log, and show why."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Mehdi Guellaf" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+botradar = "botradar.cli:main"
+
+[tool.setuptools]
+packages = ["botradar"]

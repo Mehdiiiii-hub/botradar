@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+venv/
+.venv/
+*.egg-info/
+# Real logs hold the addresses of real people.
+*.log
+*.log.gz
+*.jsonl
+*.html
+!samples/lab.jsonl
+!samples/lab-combined.log
+lab/*.pem
